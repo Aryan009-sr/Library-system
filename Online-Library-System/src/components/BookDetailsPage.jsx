@@ -1,7 +1,6 @@
-// src/components/BookDetailsPage.jsx
 import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { useSelector } from 'react-redux'; // We'll be using this with Redux
+import { useSelector } from 'react-redux';
 
 const BookDetailsPage = () => {
   const { id } = useParams();
