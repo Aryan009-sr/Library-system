@@ -16,7 +16,7 @@ This is a single-page application built with React, Vite, and Redux that simulat
 
 1.  **Clone the repository:**
     ```bash
-    git clone 
+    git clone https://github.com/Aryan009-sr/Library-system.git
     ```
 2.  **Navigate to the project directory:**
     ```bash
