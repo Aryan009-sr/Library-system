@@ -36,7 +36,7 @@ const BooksPage = () => {
             <Link 
               to={`/books?category=${category}`} 
               key={category} 
-              className="py-2 px-4 rounded-full bg-gray-200 text-gray-700 font-semibold hover:bg-gray-300 transition-colors duration-200"
+              className="py-2 px-4 rounded-full bg-gray-200  text-gray-700 font-semibold hover:bg-gray-300 transition-colors duration-200"
             >
               {category}
             </Link>
@@ -60,8 +60,10 @@ const BooksPage = () => {
           filteredBooks.map(book => (
             <div key={book.id} className="p-6 bg-white rounded-xl shadow-md hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
               <Link to={`/books/${book.id}`}> {/* Corrected Link path */}
-                <h3 className="text-xl font-bold text-blue-600 mb-1">{book.title}</h3>
-                <p className="text-gray-500">by {book.author}</p>
+                <img src={book.imageUrl} alt="" className='w-full h-50 object-contain rounded-md mb-4'/>
+                <h3 className="text-xl font-bold text-blue-600 text-center mb-1">{book.title}</h3>
+                <p className="text-gray-500 text-center">by {book.author}</p>
+                <p className='text-gray-500 text-center mt-7'> {book.description}</p>
               </Link>
             </div>
           ))
